@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "fallwatch-mobile",
+    "name": "FallWatch",
     "slug": "fallwatch-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -31,9 +31,10 @@
         {
           "image": "./assets/images/splash-icon.png",
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "backgroundColor": "#0b1120"
         }
-      ]
+      ],
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true
